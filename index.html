@@ -190,7 +190,7 @@ body.wait .hero h1 span{animation-play-state:paused}
 .send+.send{margin-left:10px}
 .slide{opacity:0;transform:scale(1.12);transition:opacity 1.4s,transform 6s linear}.slide.on{opacity:1;transform:scale(1)}
 .gh{margin:34px 0 0;font:400 1.5rem GFS Didot,serif}.gal{columns:4 190px;column-gap:12px;margin-top:26px}.gi{break-inside:avoid;margin:0 0 12px;border-radius:14px;overflow:hidden;background:var(--blush)}.gi img{display:block;width:100%;height:auto;transition:transform .6s}.gi:hover img{transform:scale(1.04)}
-.adm{color:inherit;border:1px solid currentColor;border-radius:20px;padding:3px 14px;text-decoration:none;font-size:.85rem;opacity:.85}.adm:hover{opacity:1}
+.adm{position:fixed;top:12px;right:12px;z-index:60;background:rgba(251,251,247,.88);backdrop-filter:blur(6px);color:#2c3829;border:1px solid #c8848a;border-radius:20px;padding:6px 14px;text-decoration:none;font:500 .82rem Commissioner,sans-serif}.adm:hover{background:#fff}
 </style>
 </head>
 <body class="wait">
@@ -381,7 +381,7 @@ body.wait .hero h1 span{animation-play-state:paused}
   </div>
 </section>
 </main>
-<footer>© 2026 Irini's made, <span data-el="Ρόδος">Rhodes</span> · <a class="adm" href="admin.html" data-el="Διαχείριση">Admin</a></footer>
+<footer>© 2026 Irini's made, <span data-el="Ρόδος">Rhodes</span></footer>
 
 <div class="bar">
   <a class="js-call"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span data-el="Κλήση">Call</span></a>
@@ -528,5 +528,6 @@ groups();
 hours(); details();
 $('langEl').click();
 </script>
+<a class="adm" href="admin.html" data-el="Διαχειριστής">Διαχειριστής</a>
 </body>
 </html>
